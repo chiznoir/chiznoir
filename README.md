@@ -6,12 +6,6 @@
 
 </div>
 
-### 하는 일
-
-- 실시간 데이터를 모으고 저장하는 서버 개발
-- 조회와 통계 API, 관제 시스템 백엔드 개발
-- Linux 서버 배포와 운영
-
 ### 기술
 
 <img src="https://img.shields.io/badge/C%2B%2B-24264A?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
