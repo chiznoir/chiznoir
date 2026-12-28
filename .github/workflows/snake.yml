@@ -18,15 +18,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-
-      - name: Generate activity graph
-        run: node .github/scripts/activity-graph.mjs "${{ github.repository_owner }}" dist/activity-graph.svg
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Generate snake assets
         uses: Platane/snk/svg-only@v3
         with:
