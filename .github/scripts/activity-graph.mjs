@@ -99,16 +99,16 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   text { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace; }
   .title { fill: #FAFAFA; font-size: 20px; font-weight: 600; }
   .sub { fill: #A1A1AA; font-size: 13px; }
-  .stat { fill: #FB7185; font-size: 20px; font-weight: 700; }
+  .stat { fill: #9AA8F0; font-size: 20px; font-weight: 700; }
   .axis { fill: #8B8B94; font-size: 12px; }
   .grid { stroke: #27272A; stroke-width: 1; }
-  .line { fill: none; stroke: #FB7185; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
-  .pt { fill: #121214; stroke: #FDA4AF; stroke-width: 2; }
+  .line { fill: none; stroke: #9AA8F0; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+  .pt { fill: #121214; stroke: #C3CCFF; stroke-width: 2; }
 </style>
 <defs>
   <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#E11D48" stop-opacity="0.35"/>
-    <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#5B6BC0" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#5B6BC0" stop-opacity="0"/>
   </linearGradient>
 </defs>
 <rect width="${W}" height="${H}" rx="12" fill="#121214"/>
